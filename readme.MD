@@ -61,4 +61,4 @@ Notes:
   - PUT /items/:id — update item
   - DELETE /items/:id — delete item
 
-Inspired by: FreeCodeCamp
+Inspired by: CodingCleverly @ FreeCodeCamp
